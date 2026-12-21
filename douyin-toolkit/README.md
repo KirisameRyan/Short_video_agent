@@ -127,7 +127,9 @@ https://www.douyin.com/video/0987654321
 
 ## 📄 License
 
-MIT License（自定义脚本部分）
+KirisameRyan 在本目录顶层编写的原创处理脚本和文档采用 [MITNC-1.0](LICENSE)。此前按 [MIT 许可证](https://github.com/KirisameRyan/Short_video_agent/blob/498813643de101988d237ab93bd992d1ad83a22d/douyin-toolkit/LICENSE) 发布的版本仍适用原条款。
+
+`douyin-downloader/` 继续采用[原项目的许可证](douyin-downloader/LICENSE)。本工具处理的第三方内容不在 MITNC 授权范围内。
 
 ---
 

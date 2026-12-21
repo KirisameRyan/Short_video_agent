@@ -242,7 +242,7 @@
 
 ## 📜 许可证
 
-MIT License - 详见 `LICENSE` 文件
+本目录顶层由 KirisameRyan 编写的原创处理脚本和文档采用 [MITNC-1.0](LICENSE)。
 
 **第三方组件**：
 - douyin-downloader：遵循其原始许可证

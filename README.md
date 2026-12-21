@@ -64,7 +64,7 @@
 
 | 组件 | 技术 | 说明 |
 |------|------|------|
-| AI 应用平台 | [Dify](https://github.com/langgenius/dify) (Apache 2.0) | ChatFlow / Workflow 编排 |
+| AI 应用平台 | [Dify](https://github.com/langgenius/dify) ([Dify 许可证](LICENSE)) | ChatFlow / Workflow 编排 |
 | 容器化 | Docker + Docker Compose | 一键部署 |
 | 关系数据库 | PostgreSQL | 存储对话历史与用户数据 |
 | 缓存层 | Redis | 提升响应速度 |
@@ -258,12 +258,11 @@ docker-compose up -d
 
 ---
 
-## 📄 开源协议
+## 📄 许可
 
-本项目基于 [Dify](https://github.com/langgenius/dify) 二次开发，遵循 **Apache 2.0 License**。
-
-- 原始项目：https://github.com/langgenius/dify
-- 本项目：华中科技大学 AI 智能体开发大赛参赛作品
+- KirisameRyan 在 `douyin-toolkit/` 顶层编写的原创处理脚本和文档，以及本 README 中由 KirisameRyan 独立创作的内容，采用 [MITNC-1.0](douyin-toolkit/LICENSE)。
+- [Dify](https://github.com/langgenius/dify) 及其衍生部分继续遵循[根目录的 Dify 许可证](LICENSE)，其中包含 Apache 2.0 之外的附加条件。
+- [douyin-downloader](douyin-toolkit/douyin-downloader/LICENSE) 等第三方组件保留原许可。视频、转录文本和其他第三方内容的权利归各自权利人所有。
 
 ---
 
